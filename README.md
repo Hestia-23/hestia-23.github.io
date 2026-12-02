@@ -1,6 +1,6 @@
 # hestia-23.github.io
 
-Personal portfolio. Astro 6, TypeScript strict, vanilla CSS, deployed to GitHub Pages. Live at https://hestia-23.github.io.
+Personal portfolio. Astro 7, TypeScript strict, vanilla CSS, deployed to GitHub Pages. Live at https://hestia-23.github.io.
 
 ## Structure
 
@@ -16,7 +16,7 @@ Personal portfolio. Astro 6, TypeScript strict, vanilla CSS, deployed to GitHub 
 
 ## Local Dev
 
-Requires Node >=22.12 and pnpm 11. The pnpm version is pinned via the `packageManager` field in `package.json`; run `corepack enable` to let Node provision it automatically, or install pnpm globally.
+Requires Node >=22.23.4 and pnpm 11. The pnpm version is pinned via the `packageManager` field in `package.json`; run `corepack enable` to let Node provision it automatically, or install pnpm globally.
 
 | Command | Action |
 | ------- | ------ |
