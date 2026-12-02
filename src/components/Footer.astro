@@ -2,10 +2,17 @@
 import Github from './icons/brand/Github.astro';
 import AstroLogo from './icons/brand/Astro.astro';
 import Amphora from './icons/Amphora.astro';
+
+// Astro.generator is "Astro v<version>", the same value as <meta name="generator">.
+// Reading it here keeps the footer in step with every Astro upgrade.
+const match = Astro.generator.match(/^Astro v(\d+\.\d+\.\d+\S*)$/);
+if (!match) throw new Error(`Footer: unexpected Astro.generator format: "${Astro.generator}"`);
+const astroVersion = match[1];
+const astroReleaseNotes = `https://github.com/withastro/astro/releases/tag/astro%40${astroVersion}`;
 ---
 
 <footer class="footer">
   <div>© 2026 · <a href="https://github.com/Hestia-23/hestia-23.github.io" aria-label="Source on GitHub"><Github /></a></div>
   <div class="footer-ornament"><Amphora /></div>
-  <div>Built with <a href="https://astro.build/" aria-label="Astro"><AstroLogo /></a></div>
+  <div>Built with <a href="https://astro.build/" aria-label="Astro"><AstroLogo /></a> <a href={astroReleaseNotes} aria-label={`Astro v${astroVersion} release notes`}>v{astroVersion}</a></div>
 </footer>
