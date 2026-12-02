@@ -26,6 +26,8 @@ pnpm-debug.log*
 # local working files (not for public repo)
 .scrapbook.md
 .cont.md
+.scrapbook/
+.cont/
 .mockups/
 design-system/
 hestia-hero/
